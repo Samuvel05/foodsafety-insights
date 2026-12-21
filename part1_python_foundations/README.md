@@ -87,3 +87,5 @@ Critical violations are counted with the `is_critical` column of `violation_code
 - Dates were not parsed. The date column has 12 different formats, so rows are scanned in file order in Task 8.
 - This Part covers the tasks listed above. It does not clean borough, cuisine, ZIP code or dates, and it does not
   remove duplicates or orphans.
+
+Author: Samuvel A
